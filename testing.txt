@@ -1,0 +1,3 @@
+[X] tambahkan waktu pada data yang diinputkan
+[X] bisa disimpan dengan file
+[-] sort data by data input paling terakhir (history)
